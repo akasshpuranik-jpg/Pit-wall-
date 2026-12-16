@@ -1,0 +1,24 @@
+commit 6f8b013423f1379cb2e5752644a42315178d715a
+Author: Akassh <akassh@Apples-MacBook-Air-2.local>
+Date:   Wed Dec 16 15:16:17 2026 +0530
+
+    PitWallFacts: F1 Shorts generator and first rendered videos
+
+ .env.example                                   |  16 +++
+ .github/workflows/daily.yml                    |  38 +++++++
+ .gitignore                                     |   7 ++
+ README.md                                      |  67 +++++++++++
+ brain.py                                       | 135 ++++++++++++++++++++++
+ captions.py                                    |  43 +++++++
+ config.py                                      |  68 +++++++++++
+ history-f1.json                                |   9 ++
+ make.py                                        |  79 +++++++++++++
+ output/f1-backup-offline-render.mp4            | Bin 0 -> 5873994 bytes
+ output/f1-f1-cars-could-drive-upside-down.json |  31 +++++
+ output/f1-f1-cars-could-drive-upside-down.mp4  | Bin 0 -> 5589016 bytes
+ profiles.py                                    | 106 +++++++++++++++++
+ publish.py                                     | 109 ++++++++++++++++++
+ requirements.txt                               |   5 +
+ visuals.py                                     | 152 +++++++++++++++++++++++++
+ voice.py                                       |  59 ++++++++++
+ 17 files changed, 924 insertions(+)
